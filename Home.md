@@ -103,6 +103,13 @@ This section controls global application settings like file limits and allowed t
 
 This section configures the OpenID Connect (OIDC) authentication, which is used to secure the web UI and the API.
 
+**Important**: You need to whitelist the redirects
+`https://your-server-address.com/`
+and
+`https://your-server-address.com/auth`
+
+in your OAuth Application for this app.
+
 -   `oidc_client_id`: The Client ID for this application, as registered with your OIDC provider.
 -   `oidc_client_secret`: The Client Secret for this application. Keep this value confidential.
 -   `oidc_server_metadata_url`: The URL to your OIDC provider's discovery document. This URL typically ends in `.well-known/openid-configuration` and allows the server to automatically discover other required endpoints.
